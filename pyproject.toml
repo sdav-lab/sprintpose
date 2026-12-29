@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sprintpose"
+version = "0.1.0"
+description = "2D running kinematics from a single side-on video, using YOLO and MediaPipe"
+readme = "README.md"
+requires-python = ">=3.9,<3.13"
+license = { text = "AGPL-3.0-only" }
+authors = [{ name = "Sean Davis" }]
+dependencies = [
+    "mediapipe==0.10.21",  # uses mp.solutions, which later releases may drop
+    "ultralytics>=8.3",
+    "opencv-python",
+    "numpy",
+    "scipy",
+    "matplotlib",
+]
+
+[project.optional-dependencies]
+test = ["pytest"]
+
+[project.scripts]
+sprintpose = "sprintpose.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]

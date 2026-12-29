@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the paper below."
+title: SprintPose
+type: software
+license: AGPL-3.0-only
+version: 0.1.0
+authors:
+  - family-names: Davis
+    given-names: Sean
+    affiliation: University of North Florida
+preferred-citation:
+  type: conference-paper
+  title: "A Pilot Comparison of Open-Source and Proprietary Player Tracking Systems for Collegiate Athletics"
+  authors:
+    - family-names: Davis
+      given-names: Sean
+    - family-names: Kahn
+      given-names: Julian
+    - family-names: Sweeney
+      given-names: Kristi
+  collection-title: "Proceedings of the 59th Hawaii International Conference on System Sciences"
+  year: 2026
+  start: 1516
+  end: 1525
+  isbn: 978-0-9981331-9-5
+  doi: 10.24251/HICSS.2026.180
+  url: "https://hdl.handle.net/10125/111575"
